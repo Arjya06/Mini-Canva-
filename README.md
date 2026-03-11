@@ -4,6 +4,9 @@ A sleek, feature-rich design canvas editor built with **React** and **Vite**. Cr
 
 ![Mini Canva](https://img.shields.io/badge/React-19-blue?logo=react) ![Vite](https://img.shields.io/badge/Vite-7-purple?logo=vite) ![License](https://img.shields.io/badge/License-MIT-green)
 
+
+https://mini-canva-ten.vercel.app/
+
 ---
 
 ## ✨ Features
